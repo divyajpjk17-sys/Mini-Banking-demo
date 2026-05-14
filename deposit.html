@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deposit</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <aside class="sidebar">
+        <h1>💳 MiniBank</h1>
+
+        <nav>
+            <a href="index.html">Dashboard</a>
+            <a href="deposit.html" class="active">Deposit</a>
+            <a href="withdraw.html">Withdraw</a>
+            <a href="transfer.html">Transfer</a>
+        </nav>
+    </aside>
+
+    <main class="main-content center-form">
+
+        <div class="form-card">
+            <h2>Deposit Money</h2>
+
+            <input type="number" id="depositAmount" placeholder="Enter amount">
+
+            <button onclick="depositMoney()">Deposit</button>
+        </div>
+
+    </main>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
